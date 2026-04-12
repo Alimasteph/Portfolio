@@ -1,117 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <script src="https://cdn.tailwindcss.com"></script>
-    <title>portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Alimatou Stéphanie Mbaye</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="font-sans">
+
+<body class="bg-blue-100 text-gray-800">
 
 <!-- HEADER -->
-<header class="bg-gray-900 text-white p-4">
-    <nav class="flex justify-between items-center max-w-6xl mx-auto">
-        <h1 class="text-xl font-bold">Mon Portfolio</h1>
+ <header class="□ bg-white shadow fixed w-full z-10"></header>
+  <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-xl font-bold text-black-600">Portfolio</h1>
 
-        <ul class="hidden md:flex gap-6">
-            <li><a href="#hero" class="hover:text-gray-400">Accueil</a></li>
-            <li><a href="#about" class="hover:text-gray-400">À propos</a></li>
-            <li><a href="#formation" class="hover:text-gray-400">Formation</a></li>
-            <li><a href="#experience" class="hover:text-gray-400">Expérience</a></li>
-            <li><a href="#skills" class="hover:text-gray-400">Compétences</a></li>
-            <li><a href="#projects" class="hover:text-gray-400">Projets</a></li>
-            <li><a href="#contact" class="hover:text-gray-400">Contact</a></li>
-        </ul>
-    </nav>
+    <ul class="hidden md:flex gap-6 font-medium">
+      <li><a href="#hero" class="hover:text-violet-500">Accueil</a></li>
+      <li><a href="#about" class="hover:text-blue-500">À propos</a></li>
+      <li><a href="#formation" class="hover:text-blue-500">Formation</a></li>
+      <li><a href="#experience" class="hover:text-blue-500">Expérience</a></li>
+      <li><a href="#skills" class="hover:text-blue-500">Compétences</a></li>
+      <li><a href="#projects" class="hover:text-blue-500">Projets</a></li>
+      <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+    </ul>
+  </nav>
 </header>
 
 <!-- HERO -->
-<section id="hero" class="text-center py-24 bg-gray-100">
-    <h2 class="text-4xl font-bold mb-4">Bonjour, je suis Alimatou Stéphanie Mbaye</h2>
-    <p class="text-lg">Étudiante en développement web passionnée par le digital</p>
+<section id="hero" class="h-screen flex flex-col justify-center items-center text-center px-4">
+  <img src="Ma photo.jpeg" class="w-32 h-32 rounded-full mb-4 shadow-lg object-cover">
+
+  <h2 class="text-4xl md:text-5xl font-bold mb-4">
+    Bonjour, je suis <span class="text-blue-600">Alimatou Stéphanie Mbaye</span>
+  </h2>
+
+  <p class="text-lg text-gray-600 max-w-xl">
+    Étudiante en développement web passionnée par la création de sites modernes et interactifs.
+  </p>
+
+  <a href="#projects" class="mt-6 bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+    Voir mes projets
+  </a>
 </section>
 
 <!-- À PROPOS -->
-<section id="about" class="py-16 max-w-5xl mx-auto px-4">
-    <h2 class="text-2xl font-bold mb-4">À propos</h2>
-    <p>
-        Je suis une étudiante motivée et passionnée par le développement web. 
-        J’aime créer des interfaces modernes et améliorer l’expérience utilisateur. 
-        Je suis sérieuse, curieuse et toujours prête à apprendre de nouvelles technologies.
+<section id="about" class="py-20 bg-white"></section>
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">À propos de moi</h2>
+
+    <p class="text-gray-600 leading-relaxed">
+      Je suis une étudiante motivée et passionnée par le développement web. 
+      J’aime concevoir des interfaces modernes, dynamiques et adaptées à tous les écrans. 
+      Curieuse et déterminée, je cherche constamment à améliorer mes compétences 
+      et à réaliser des projets innovants.
     </p>
+  </div>
 </section>
 
 <!-- FORMATION -->
-<section id="formation" class="bg-gray-100 py-16 px-4">
-    <div class="max-w-5xl mx-auto">
-        <h2 class="text-2xl font-bold mb-4">Formation</h2>
-        <ul class="space-y-2">
-            <li>2024 -2026 Formation en Développement Web/Genie Informatique</li>
-            <li>2023 - Baccalauréat</li>
-        </ul>
-    </div>
+<section id="formation" class="py-20 bg-gray-100"></section>
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Formation</h2>
+
+    <ul class="space-y-4 text-center">
+        <li class="bg-white p-4 rounded-xl shadow">2024_2026 - Formation en Génie Informatique à UNIPRO</li>
+      <li class="bg-white p-4 rounded-xl shadow">2024 - Formation en Développement Web à L'UNCHK</li>
+      <li class="bg-white p-4 rounded-xl shadow">2023 - Baccalauréat</li>
+    </ul>
+  </div>
 </section>
 
 <!-- EXPÉRIENCE -->
-<section id="experience" class="py-16 max-w-5xl mx-auto px-4">
-    <h2 class="text-2xl font-bold mb-4">Expériences professionnelles</h2>
-    <ul class="space-y-2">
-        <li>Stage en entreprise TGI (Genie informatique)</li>
-        <li>Conseillère commerciale</li>
+<section id="experience" class="py-20 bg-white"></section>
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Expériences professionnelles</h2>
+
+    <ul class="space-y-4 text-center">
+      <li class="bg-gray-100 p-4 rounded-xl shadow">Stage en développement web</li>
+      <li class="bg-gray-100 p-4 rounded-xl shadow">Réalisation de projets personnels</li>
     </ul>
+  </div>
 </section>
 
 <!-- COMPÉTENCES -->
-<section id="skills" class="bg-gray-100 py-16 px-4">
-    <div class="max-w-5xl mx-auto">
-        <h2 class="text-2xl font-bold mb-4">Compétences</h2>
+<section id="skills" class="py-20 bg-gray-100">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Mes Compétences</h2>
 
-        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-            <span class="bg-white p-3 shadow">HTML</span>
-            <span class="bg-white p-3 shadow">CSS</span>
-            <span class="bg-white p-3 shadow">Tailwind CSS</span>
-            <span class="bg-white p-3 shadow">Git & GitHub</span>
-        </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6 text-center">
+      <div class="bg-white p-4 rounded-xl shadow hover:scale-105 transition">HTML</div>
+      <div class="bg-white p-4 rounded-xl shadow hover:scale-105 transition">CSS</div>
+      <div class="bg-white p-4 rounded-xl shadow hover:scale-105 transition">Tailwind CSS</div>
+      <div class="bg-white p-4 rounded-xl shadow hover:scale-105 transition">JavaScript</div>
+      <div class="bg-white p-4 rounded-xl shadow hover:scale-105 transition">Git & GitHub</div>
+      <div class="bg-white p-4 rounded-xl shadow hover:scale-105 transition">Responsive Design</div>
     </div>
+  </div>
 </section>
 
 <!-- PROJETS -->
-<section id="projects" class="py-16 max-w-5xl mx-auto px-4">
-    <h2 class="text-2xl font-bold mb-6">Projets</h2>
+<section id="projects" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Mes Projets</h2>
 
-    <div class="grid md:grid-cols-2 gap-6">
+    <div class="grid md:grid-cols-2 gap-8">
 
-        <div class="bg-gray-100 p-4 shadow hover:scale-105 transition">
-            <h3 class="font-bold text-lg">Portfolio Personnel</h3>
-            <p>Realisation d'un Portfolio Professionnel.</p>
-        </div>
+      <div class="bg-gray-100 p-6 rounded-xl shadow hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-2">Portfolio Personnel</h3>
+        <p class="text-gray-600">
+          Création d’un site web moderne pour présenter mon profil, mes compétences et mes projets.
+        </p>
+      </div>
 
-        <div class="bg-gray-100 p-4 shadow hover:scale-105 transition">
-            <h3 class="font-bold text-lg">Site Vitrine</h3>
-            <p>Creation d'un CV.</p>
-        </div>
+      <div class="bg-gray-100 p-6 rounded-xl shadow hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-2">Site Vitrine</h3>
+        <p class="text-gray-600">
+          Développement d’un site web responsive pour une entreprise avec une interface moderne.
+        </p>
+      </div>
 
     </div>
+  </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="bg-gray-100 py-16 px-4">
-    <div class="max-w-xl mx-auto">
-        <h2 class="text-2xl font-bold mb-4">Contact</h2>
+<section id="contact" class="py-20 bg-gray-100">
+  <div class="max-w-xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-6">Contact</h2>
 
-        <form class="flex flex-col gap-4">
-            <input type="text" placeholder="Nom" class="p-2 border">
-            <input type="email" placeholder="Email" class="p-2 border">
-            <textarea placeholder="Message" class="p-2 border"></textarea>
-            <button class="bg-gray-900 text-white p-2">Envoyer</button>
-        </form>
-    </div>
+    <form class="flex flex-col gap-4">
+      <input type="text" placeholder="Nom" class="p-3 border rounded-lg">
+      <input type="email" placeholder="Email" class="p-3 border rounded-lg">
+      <textarea placeholder="Message" class="p-3 border rounded-lg"></textarea>
+      <button class="bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700 transition">
+        Envoyer
+      </button>
+    </form>
+  </div>
 </section>
 
 <!-- FOOTER -->
 <footer class="bg-gray-900 text-white text-center p-6">
-    <p>© 2026 - Alimatou Stéphanie Mbaye</p>
-    <p>Email : limasteph24@gmail.com</p>
+  <p>© 2026 -Alimatou Stéphanie Mbaye</p>
+  <p class="text-sm text-gray-400">Email : limasteph24@gmail.com</p>
 </footer>
 
 </body>
